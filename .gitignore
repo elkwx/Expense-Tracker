@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Файлы данных (пользовательские данные не коммитим)
+expenses.json
+*.json
+*.db
+*.sqlite3
+*.sqlite
+
+# Редакторы кода
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.temp
+
+# Виртуальное окружение
+venv/
+env/
+ENV/
+.venv/
+.env/
+.venv
+
+# Файлы IDE
+.project
+.classpath
+.settings/
+*.sublime-*
+*.code-workspace
+
+# Файлы отчётов
+*.pyreport
+*.html
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Файлы тестов
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
